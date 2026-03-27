@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "Animations and layout transitions for a premium feel"
+  "react-hook-form": "Form state management"
+  "@hookform/resolvers": "Zod validation integration"
+
+images:
+  - path: "artifacts/whatsapp-bot/public/images/bg-pattern.png"
+    description: "Subtle, elegant abstract geometric pattern using very light shades of green and teal, soft lighting, professional and clean, suitable for a bright app background"
+    aspect_ratio: "16:9"
+
+notes:
+  - Requires API to be running for QR code generation and broadcasting
+  - Assumes generated orval hooks in @workspace/api-client-react
